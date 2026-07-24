@@ -1,0 +1,22 @@
+### base URL Variable
+@baseUrl = https://music.onlineincomehub.org/internapi
+
+POST {{baseUrl}}/register.php
+Content-Type: application/json
+
+
+{
+    "username": "nobert owomugisha",
+    "email": "owomugisha@gmail.com",
+    "password": "nobert@123"
+}
+
+
+#### test the endpoint for login
+POST {{baseUrl}}/login.php
+Content-Type: application/json
+
+{
+   "email": "owomugishanobert21@gmail.com",
+   "password": "nober3"
+}
